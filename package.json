@@ -26,6 +26,7 @@
     "@unocss/astro": "^0.65.3",
     "astro": "^7.2.1",
     "jimp": "^1.6.0",
+    "jsbarcode": "^3.12.3",
     "jsdom": "^25.0.0",
     "libvips": "^0.0.2",
     "lightningcss": "^1.33.0",
@@ -39,6 +40,7 @@
     "svelte-preprocess": "^6.0.5",
     "tailwindcss": "^4.3.3",
     "ultrahtml": "^1.6.0",
+    "virtuaaliviivakoodi": "^3.1.0",
     "wrangler": "^4.121.0",
     "xp.css": "^0.2.6"
   },
