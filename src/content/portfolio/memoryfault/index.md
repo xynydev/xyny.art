@@ -1,6 +1,7 @@
 ---
 title: "mem()ry^^fault"
 desc: "Exploring the textures inherent to digital images and the accumulating effects of digital filters."
+date: 2026-01-01
 gallery:
     - sectiontitle: "memetic"
       sectiondesc: "source images are memetic in nature (read: i browsed my phone's downloads folder) making the series closer to net art"

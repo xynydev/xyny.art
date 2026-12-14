@@ -9,6 +9,7 @@ export const collections = {
       z.object({
         title: z.string(),
         desc: z.string(),
+        date: z.date(),
         gallery: z.array(
           z.object({
             sectiontitle: z.string(),

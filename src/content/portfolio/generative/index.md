@@ -1,6 +1,7 @@
 ---
 title: "generative art"
 desc: "Generative art is the meditative practice of programming instructions for a computer to autonomously make something graphical, and subsequently forgetting where you are and what you are doing, ending up just staring at the process."
+date: 2025-06-06
 gallery:
   - sectiontitle: "openrndr"
     sectiondesc: "static screenshots from sketches with OPENRNDR"

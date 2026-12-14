@@ -6,7 +6,9 @@ import SubtextWriter from "@components/basic/SubtextWriter.svelte";
 
 import { getEntry, getCollection } from "astro:content";
 const about = await getEntry("about", "about");
-const portfolio = await getCollection("portfolio");
+const portfolio = (await getCollection("portfolio")).sort(
+    (a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
+);
 
 import { fetchPixelfedFeed } from "src/util/fetchPixelfedFeed";
 const pixelfedFeed = await fetchPixelfedFeed();
