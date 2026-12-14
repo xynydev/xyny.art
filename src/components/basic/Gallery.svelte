@@ -144,6 +144,6 @@
 
 <style>
     .image-rendering {
-        image-rendering: pixelated;
+        image-rendering: auto;
     }
 </style>
